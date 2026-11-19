@@ -42,7 +42,7 @@ Knowledge base (from the GTM Starter Kit)
 - `knowledge-base/playbooks/copy-frameworks.md`, `copy-iron-laws.md`, `copy-bans.yaml`, `linkedin-dm-frameworks.md`: copy rules and frameworks
 - `knowledge-base/playbooks/clay/`: `actions-data-credits.md`, `expert.md`, `formulas.md`, `iron-laws.md`, `prompts.md` (Clay how-tos)
 - `knowledge-base/playbooks/templates/facts-template.md`: template for `context/messaging/facts.md`
-- `knowledge-base/learnings/`: empty until the first campaign runs
+- `knowledge-base/learnings/`: one file per ISO week. `2026-W47.md`: W1 first Clay run (0 qualified; funnel, cost, build lessons)
 
 Tracking
 - `weekly-priorities/2026-W46.md`: this week's steps and their status
