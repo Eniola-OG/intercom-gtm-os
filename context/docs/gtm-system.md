@@ -222,6 +222,7 @@ The end-to-end outbound system, from signal to CRM and back into the Context OS.
 |---|---|
 | **What happens** | Every contacted company and every reply is written to the CRM with where it came from, so results can be traced to a signal |
 | **Tool** | Salesforce Sales Cloud (Proposed. INFERRED fit, since Fin is part of Salesforce, company.md C3). Synced from Clay and the sender |
+| **Bootcamp build (Week 3)** | HubSpot trial: lifecycle stages, the Fin deal pipeline and the demo request → MQL workflow, with Clay filling the three fit facts (employee band, HQ region, helpdesk) through a webhook and write-back. Rules in `context/docs/crm-rules.md`, build steps in `output/hubspot-week3/fin-hubspot-build-guide.md` |
 
 | Field written | Example values |
 |---|---|

@@ -19,6 +19,7 @@ Context
 - `context/icp/personas.md`: champion, economic buyer, influencer
 - `context/icp/exclusion-list.md`: who we never approach (hard filters, not-a-fit, suppression), with sources
 - `context/icp/signal-matrix.md`: segments by persona with angles, signals scored on the four tests, top four to build, workflow tracker
+- `context/docs/crm-rules.md`: HubSpot rules: ICP fit check for demo requests, lifecycle stages, lead status, ownership, Fin deal pipeline, queues, Clay enrichment of the fit facts
 - `context/docs/gtm-system.md`: outbound system end to end, with tools, decisions, the weekly feedback loop and the four-pillar check
 - `context/positioning/value-proposition.md`: job, pain, gain and proof for each persona
 - `context/positioning/positioning.md`: category, target customer, current alternatives, unique value, proof, positioning statement
@@ -31,6 +32,7 @@ Context
 Output
 - `output/campaigns/campaign-strategy.md`: 19 ranked campaign ideas with mother intent, signal, angle, volume band, difficulty and tier
 - `output/campaigns/hiring-support-agents-in-bulk/workflow-spec.md`: workflow spec for W1 with the full copy (3 emails, 2 LinkedIn DMs), COPY-APPROVED
+- `output/hubspot-week3/fin-hubspot-build-guide.md`: beginner HubSpot build guide for Week 3 (properties, Fin pipeline, demo form, Workflow 1 demo request → MQL, Workflow 2 SQL → deal, tests, reports, Part 8 Clay enrichment and write-back)
 - `output/campaigns/hiring-support-agents-in-bulk/hiring-support-agents-in-bulk-clay-build-guide.md`: step-by-step Clay build guide for W1 (4 tables, Parts 0 to 12), with the flow diagram (`-clay-flow.png`, `.html`, `.json`) next to it
 
 Diagrams
